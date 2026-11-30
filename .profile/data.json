@@ -1,7 +1,7 @@
 {
- "key": "c9939947",
+ "key": "baa04dd9",
  "stars": 0,
- "contributions": 59,
+ "contributions": 55,
  "repos": 6,
  "followers": 1,
  "languages": [
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
