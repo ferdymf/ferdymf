@@ -1,10 +1,14 @@
 {
- "key": "bb93d1a0",
+ "key": "b0af60ab",
  "stars": 0,
- "contributions": 55,
- "repos": 6,
+ "contributions": 56,
+ "repos": 7,
  "followers": 1,
  "languages": [
+  [
+   "Rust",
+   216803
+  ],
   [
    "Python",
    106080
@@ -137,18 +141,99 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 5,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 2
  },
- "pins": [],
+ "pins": [
+  {
+   "name": "yfyt",
+   "url": "https://github.com/ferdymf/yfyt",
+   "text": "Minimalist, fast YouTube TUI & CLI written in Rust with native Kitty/Sixel/Halfblock thumbnail previews",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "cli",
+    "kitty",
+    "mpv",
+    "ratatui",
+    "rust",
+    "tui",
+    "youtube",
+    "yt-dlp"
+   ]
+  },
+  {
+   "name": "FetchDrop",
+   "url": "https://github.com/ferdymf/FetchDrop",
+   "text": "Social Media Downloader",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "customtkinter",
+    "downloader",
+    "gui",
+    "python",
+    "yt-dlp"
+   ]
+  },
+  {
+   "name": "Python",
+   "url": "https://github.com/ferdymf/Python",
+   "text": "Python Learning Projects & Mini Scripts",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "beginner",
+    "learning",
+    "mini-projects",
+    "python"
+   ]
+  },
+  {
+   "name": "Tiktok-Downloader",
+   "url": "https://github.com/ferdymf/Tiktok-Downloader",
+   "text": "TikTok Video Downloader PWA — No Watermark",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": [
+    "downloader",
+    "pwa",
+    "react",
+    "tiktok",
+    "vite"
+   ]
+  }
+ ],
  "all": [
+  {
+   "name": "yfyt",
+   "url": "https://github.com/ferdymf/yfyt",
+   "text": "Minimalist, fast YouTube TUI & CLI written in Rust with native Kitty/Sixel/Halfblock thumbnail previews",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "cli",
+    "kitty",
+    "mpv",
+    "ratatui",
+    "rust",
+    "tui",
+    "youtube",
+    "yt-dlp"
+   ]
+  },
   {
    "name": "ferdymf",
    "url": "https://github.com/ferdymf/ferdymf",
