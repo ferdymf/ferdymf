@@ -6,11 +6,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/ferdymf/Python"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-python-dark.svg"><img src="assets/project-python-light.svg" width="49%" alt="Python"></picture></a>&nbsp;<a href="https://github.com/ferdymf/FetchDrop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-fetchdrop-dark.svg"><img src="assets/project-fetchdrop-light.svg" width="49%" alt="FetchDrop"></picture></a>
+<a href="https://github.com/ferdymf/yfyt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-yfyt-dark.svg"><img src="assets/project-yfyt-light.svg" width="49%" alt="yfyt"></picture></a>&nbsp;<a href="https://github.com/ferdymf/FetchDrop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-fetchdrop-dark.svg"><img src="assets/project-fetchdrop-light.svg" width="49%" alt="FetchDrop"></picture></a>
 
-<a href="https://github.com/ferdymf/Restaurant-POS-System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-restaurant-pos-system-dark.svg"><img src="assets/project-restaurant-pos-system-light.svg" width="49%" alt="Restaurant-POS-System"></picture></a>&nbsp;<a href="https://github.com/ferdymf/Tiktok-Downloader"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-tiktok-downloader-dark.svg"><img src="assets/project-tiktok-downloader-light.svg" width="49%" alt="Tiktok-Downloader"></picture></a>
-
-<a href="https://github.com/ferdymf/IoT-Code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-iot-code-dark.svg"><img src="assets/project-iot-code-light.svg" width="49%" alt="IoT-Code"></picture></a>&nbsp;<a href="https://github.com/ferdymf/ferdymf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ferdymf-dark.svg"><img src="assets/project-ferdymf-light.svg" width="49%" alt="ferdymf"></picture></a>
+<a href="https://github.com/ferdymf/Python"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-python-dark.svg"><img src="assets/project-python-light.svg" width="49%" alt="Python"></picture></a>&nbsp;<a href="https://github.com/ferdymf/Tiktok-Downloader"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-tiktok-downloader-dark.svg"><img src="assets/project-tiktok-downloader-light.svg" width="49%" alt="Tiktok-Downloader"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
