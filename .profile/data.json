@@ -1,13 +1,13 @@
 {
- "key": "9cfb4356",
+ "key": "de1349c3",
  "stars": 0,
- "contributions": 77,
+ "contributions": 83,
  "repos": 7,
  "followers": 1,
  "languages": [
   [
    "Rust",
-   467104
+   584071
   ],
   [
    "Python",
@@ -113,9 +113,13 @@
    {
     "c": 21,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,8 +128,8 @@
   ]
  ],
  "streak": {
-  "current": 2,
-  "longest": 2
+  "current": 3,
+  "longest": 3
  },
  "pins": [
   {
