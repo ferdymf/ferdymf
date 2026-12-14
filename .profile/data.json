@@ -1,21 +1,17 @@
 {
- "key": "736eb44d",
+ "key": "57bf973a",
  "stars": 0,
- "contributions": 109,
+ "contributions": 113,
  "repos": 7,
  "followers": 1,
  "languages": [
   [
    "Rust",
-   925016
-  ],
-  [
-   "HTML",
-   37155
+   959059
   ],
   [
    "TypeScript",
-   36542
+   159035
   ],
   [
    "Python",
@@ -27,11 +23,15 @@
   ],
   [
    "JavaScript",
-   7752
+   13039
+  ],
+  [
+   "HTML",
+   10688
   ],
   [
    "CSS",
-   1781
+   4588
   ]
  ],
  "days": [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 13,
     "day": 14,
     "today": true
    },
@@ -185,16 +185,20 @@
   {
    "name": "Tiktok-Downloader",
    "url": "https://github.com/ferdymf/Tiktok-Downloader",
-   "text": "TikTok Video Downloader PWA — No Watermark",
+   "text": "Minimalist, fast TikTok video, photo slideshow & MP3 downloader PWA — watermark-free with pure AMOLED dark UI",
    "fork": false,
    "stars": 0,
-   "language": "HTML",
+   "language": "TypeScript",
    "topics": [
     "downloader",
     "pwa",
     "react",
     "tiktok",
-    "vite"
+    "vite",
+    "no-watermark",
+    "tailwindcss",
+    "tiktok-downloader",
+    "typescript"
    ]
   }
  ],
@@ -247,16 +251,20 @@
   {
    "name": "Tiktok-Downloader",
    "url": "https://github.com/ferdymf/Tiktok-Downloader",
-   "text": "TikTok Video Downloader PWA — No Watermark",
+   "text": "Minimalist, fast TikTok video, photo slideshow & MP3 downloader PWA — watermark-free with pure AMOLED dark UI",
    "fork": false,
    "stars": 0,
-   "language": "HTML",
+   "language": "TypeScript",
    "topics": [
     "downloader",
     "pwa",
     "react",
     "tiktok",
-    "vite"
+    "vite",
+    "no-watermark",
+    "tailwindcss",
+    "tiktok-downloader",
+    "typescript"
    ]
   },
   {
