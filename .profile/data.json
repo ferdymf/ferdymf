@@ -1,13 +1,13 @@
 {
- "key": "eecf00ca",
+ "key": "736eb44d",
  "stars": 0,
- "contributions": 106,
+ "contributions": 109,
  "repos": 7,
  "followers": 1,
  "languages": [
   [
    "Rust",
-   928778
+   925016
   ],
   [
    "HTML",
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 9,
     "day": 14,
     "today": true
    },
@@ -153,16 +153,19 @@
   {
    "name": "FetchDrop",
    "url": "https://github.com/ferdymf/FetchDrop",
-   "text": "Social Media Downloader",
+   "text": "Portable cross-platform media downloader & MP3 extractor written in Rust with iced",
    "fork": false,
    "stars": 0,
    "language": "Rust",
    "topics": [
-    "customtkinter",
     "downloader",
     "gui",
-    "python",
-    "yt-dlp"
+    "yt-dlp",
+    "cross-platform",
+    "desktop",
+    "ffmpeg",
+    "iced",
+    "rust"
    ]
   },
   {
@@ -226,16 +229,19 @@
   {
    "name": "FetchDrop",
    "url": "https://github.com/ferdymf/FetchDrop",
-   "text": "Social Media Downloader",
+   "text": "Portable cross-platform media downloader & MP3 extractor written in Rust with iced",
    "fork": false,
    "stars": 0,
    "language": "Rust",
    "topics": [
-    "customtkinter",
     "downloader",
     "gui",
-    "python",
-    "yt-dlp"
+    "yt-dlp",
+    "cross-platform",
+    "desktop",
+    "ffmpeg",
+    "iced",
+    "rust"
    ]
   },
   {
